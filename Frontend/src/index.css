@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Agar aap ne body styling rakhni hai toh aise likhein */
+@theme {
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-gray-50);
+  font-family: var(--font-inter);
+}
